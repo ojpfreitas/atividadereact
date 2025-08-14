@@ -10,7 +10,10 @@ export const TaskContext = createContext({
 
 export const TaskContextProvider = ({ children }) => {
   const [tasks, setTasks] = useState([
-    { id: new Date().toISOString(), description: "task", done: false },
+    { id: new Date().toISOString(), 
+      title: "Task", 
+      description: "Description", 
+      done: false },
   ]);
 
   const addTask = (task) => {
